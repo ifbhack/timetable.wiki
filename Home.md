@@ -16,5 +16,7 @@ time and complexity, since most of us are full-time students with lives to live.
 * Discover Others - students can discover others that share the same class(es). 
 * Multiple Connections - students can specify their best contact method(s) for others to get in touch.
 
+## This Wiki
+
 As the project progresses, this wiki will be updated with docs explaining different components of the
 project.
