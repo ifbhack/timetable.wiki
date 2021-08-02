@@ -9,12 +9,19 @@ experience working in team environments and collaborating together on a project.
 For this project, we wanted to lay out a fixed set of requirements to reduce development
 time and complexity, since most of us are full-time students with lives to live.
 
-## Base Requirements / Features
+## Base Requirements (Features)
 
-* Passwordless - simpler and somewhat more secure approach to authentication.
+The following are the base requirements, these will be shared for both the web interface and discord bot.
+
 * Upload Timetable - students can upload their timetable using [QUT's Timetable Planner](https://timetable-planner.apps.qut.edu.au/). (Working on better solution)
 * Discover Others - students can discover others that share the same class(es). 
 * Multiple Connections - students can specify their best contact method(s) for others to get in touch.
+
+### Web Front-End
+
+* Passwordless - simpler and somewhat more secure approach to authentication.
+
+### Discord Bot
 
 ## This Wiki
 
