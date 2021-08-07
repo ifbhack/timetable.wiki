@@ -4,7 +4,7 @@ A user story provides an informal explanation of a feature, from a user's perspe
 
 General user stories that should apply to all aspects of the application.
 
-## 1) Upload my timetable
+## 1) Upload timetable
 
 As a QUT student, I want to upload my timetable so I can gain access to other features or functionality of the application.
 
